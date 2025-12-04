@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chalé Rochedo</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="main-header" role="banner">
+    <div class="container header-content">
+      <div class="logo">
+        <img src="img/logo.png" alt="Logo Chalé Monjolo" />
+      </div>
+
+      <!-- NAV DESKTOP -->
+      <nav class="main-nav" aria-label="Principal">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#o-chale">O Chalé</a></li>
+          <li><a href="#comodidades">Comodidades</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-wa" href="https://wa.me/message/5V5UHMD44VEFJ1" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-reserve" href="https://hbook-lb.hsystem.com.br/Booking?companyId=689e18ff34085b6a14ff087a" target="_blank" rel="noopener">Reservar</a>
+      </div>
+
+      <!-- BOTÃO HAMBÚRGUER (mobile) -->
+      <button class="menu-toggle" aria-label="Abrir menu" aria-controls="mobile-nav" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MENU MOBILE (DROPDOWN) -->
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Menu mobile">
+    <div class="mobile-nav-inner">
+      <img src="img/logo.png" alt="Logo Chalé Monjolo" class="mobile-logo" />
+      <ul class="mobile-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#o-chale">O Chalé</a></li>
+        <li><a href="#comodidades">Comodidades</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+      </ul>
+      <div class="mobile-actions">
+        <a class="btn btn-wa" href="https://wa.me/message/5V5UHMD44VEFJ1" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-reserve" href="https://hbook-lb.hsystem.com.br/Booking?companyId=689e18ff34085b6a14ff087a" target="_blank" rel="noopener">Reservar</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO COM SLIDER -->
+  <section id="home" class="hero" aria-label="Destaques">
+    <div class="slides">
+      <div class="slide active" style="background-image:url('img/principal.jpeg')"></div>
+      <div class="slide" style="background-image:url('img/slide\ 2.jpeg')"></div>
+      <div class="slide" style="background-image:url('img/slide3.jpeg')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content container">
+      <p class="subtitle">O SEU PRÓXIMO REFÚGIO</p>
+      <h2>A Natureza ao Seu Lado, o Conforto ao Seu Alcance </h2>
+      <a class="btn-hero" href="https://hbook-lb.hsystem.com.br/Booking?companyId=689e18ff34085b6a14ff087a" target="_blank" rel="noopener">
+        Ver disponibilidade e reservar
+      </a>
+      <p class="reserve-note">Reservas seguras através da nossa plataforma parceira.</p>
+    </div>
+
+    <div class="arrows">
+      <button class="arrow prev" aria-label="Slide anterior">&#10094;</button>
+      <button class="arrow next" aria-label="Próximo slide">&#10095;</button>
+    </div>
+    <div class="dots" aria-label="Navegação de slides"></div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="o-chale" class="about-section">
+    <div class="container about-grid">
+      <div class="about-text-content">
+        <p class="section-tag">ROCHEDO</p>
+        <h3>Mais Que um Chalé, uma Experiência</h3>
+        <p>O Chalé Rochedo é um refúgio exclusivo para casais em Lapinha da Serra, a apenas 135 km de Belo Horizonte. Cercado pela natureza e próximo às cachoeiras mais encantadoras da região, oferece o cenário perfeito para momentos únicos a dois.
+
+Você aproveita privacidade total, piscina aquecida com borda infinita, banheira de hidromassagem, cozinha completa, estacionamento privativo e café da manhã incluso — conforto e charme para uma experiência inesquecível.</p>
+      </div>
+      <div class="about-image-content">
+        <img src="img/principal.jpeg" alt="Piscina privativa do chalé" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- COMODIDADES -->
+  <!-- COMODIDADES -->
+<section id="comodidades" class="features-section">
+  <div class="container">
+    <h3>Comodidades Exclusivas</h3>
+    <div class="features-grid">
+      <div class="feature-item feature-piscina">
+        <div class="feature-content-overlay">
+          <h4>Banheiro Privativa</h4>
+          <p>Totalmente equipado.</p>
+        </div>
+      </div>
+      <div class="feature-item feature-cozinha">
+        <div class="feature-content-overlay">
+          <h4>Cozinha Equipada</h4>
+          <p>Equipamentos de qualidade para suas receitas.</p>
+        </div>
+      </div>
+      <div class="feature-item feature-banheira">
+        <div class="feature-content-overlay">
+          <h4>Banheira de Hidromassagem</h4>
+          <p>Com vista para as montanhas.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- GALERIA COMPLETA -->
+  <section id="galeria" class="gallery-section">
+    <div class="container">
+      <h3>Nossa Galeria</h3>
+      <p class="gallery-intro">Veja em detalhes a beleza e o luxo do Chalé Rochedo.</p>
+
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="img/chele rochedo  (1).jpeg" alt="Vista da piscina e montanha"></div>
+        <div class="gallery-item"><img src="img/chele rochedo  (11).jpeg" alt="Suíte principal iluminada"></div>
+        <div class="gallery-item"><img src="img/chele rochedo  (2).jpeg" alt="Cozinha gourmet e jantar"></div>
+        <div class="gallery-item"><img src="img/chele rochedo  (3).jpeg" alt="Banheira externa relaxante"></div>
+        <div class="gallery-item"><img src="img/chele rochedo  (4).jpeg" alt="Vista noturna do chalé"></div>
+        <div class="gallery-item"><img src="img/chele rochedo  (5).jpeg" alt="Deck com área de descanso"></div>
+        <div class="gallery-item"><img src="img/chele rochedo  (7).jpeg" alt="Fachada diurna com jardim"></div>
+        <div class="gallery-item"><img src="img/chele rochedo  (9).jpeg" alt="Detalhes rústicos do chalé"></div>
+          <div class="gallery-item"><img src="img/banheiro.jpeg" alt="Detalhes rústicos do chalé"></div>
+            <div class="gallery-item"><img src="img/cozinha.jpeg" alt="Detalhes rústicos do chalé"></div>
+              <div class="gallery-item"><img src="img/nova.jpeg" alt="Detalhes rústicos do chalé"></div>
+              <div class="gallery-item"><img src="img/quarto completo.jpeg" alt="Detalhes rústicos do chalé"></div>
+        
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="main-footer">
+    <div class="container footer-content">
+      <div class="footer-block">
+        <img class="footer-logo" src="img/logo.png" alt="Logo Chalé Monjolo" />
+        <p>Seu refúgio de luxo na montanha.<br>
+          <a href="#">Política de Privacidade</a> | <a href="#">Termos de Uso</a></p>
+      </div>
+      <div class="footer-block">
+        <h4>Contato</h4>
+        <p>Email: chalerochedo@gmail.com<br>Telefone: (31) 99840-4043</p>
+        <a class="footer-whatsapp" href="https://wa.me/message/5V5UHMD44VEFJ1" target="_blank" rel="noopener">Fale Conosco pelo WhatsApp</a>
+      </div>
+      <div class="footer-block">
+        <h4>Siga-nos</h4>
+        <div class="social-links">
+          <a href="https://www.instagram.com/chalerochedo/?igsh=MWJsc3Q0YThkZHl2cQ%3D%3D#" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.facebook.com/SEUFACEBOOK" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Chalé Rochedo. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Visualização de imagem">
+    <span class="close-btn" aria-label="Fechar">&times;</span>
+    <div class="lightbox-content-wrapper">
+      <img id="lightbox-img" class="lightbox-content" alt="">
+    </div>
+    <div class="lightbox-caption" aria-live="polite"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
